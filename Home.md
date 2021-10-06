@@ -2,4 +2,4 @@
 tba
 ## Project Documents
 * [[User Stories]]
-* [[Schedule]]
+* [[Team Schedule]]
