@@ -15,9 +15,9 @@ TBA
 ***
 
 ## Team Members and contributors
-### Product owner
+### Product Owner
 * [Purich TRAINORAPONG](https://github.com/jeanyjean)
-### Scrum master
+### Scrum Master
 * [Nuttapol KORCHAROENRAT](https://github.com/nuttapol-kor)
 ### Development Team
 * [Ingkharat JANGCHUD](https://github.com/ingkharatj) 
