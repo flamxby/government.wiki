@@ -1,5 +1,6 @@
 # Document
-* [User Stories](https://docs.google.com/document/d/1Dophc_4eZlWJ9U2j5ZpkZgf_QABirCX_Oah5ddnyMVI/edit?usp=sharing)
+* [User Stories Document](https://docs.google.com/document/d/1Dophc_4eZlWJ9U2j5ZpkZgf_QABirCX_Oah5ddnyMVI/edit?usp=sharing)
+* [User Stories Presentation](https://docs.google.com/presentation/d/1CDGxYnXnD_BmAbxId7MS8cho0NelSyvZdL5h8_xtklY/edit?usp=sharing)
 
 ***
 # User Stories
@@ -49,6 +50,7 @@
             </tbody>
         </table>
         <!-- End: US_1 -->
+        <br>
         <!-- Start: US_2 -->
         <b>User Story ID: US_2</b>
         <table>
@@ -86,6 +88,7 @@
             </tbody>
         </table>
         <!-- End: US_2 -->
+        <br>
         <!-- Start: US_3 -->
         <b>User Story ID: US_3</b>
         <table>
@@ -122,6 +125,7 @@
             </tbody>
         </table>
         <!-- End: US_3 -->
+        <br>
         <!-- Start: US_4 -->
         <b>User Story ID: US_4</b>
         <table>
@@ -158,6 +162,7 @@
             </tbody>
         </table>
         <!-- End: US_4 -->
+        <br>
         <!-- Start: US_5 -->
         <b>User Story ID: US_5</b>
         <table>
@@ -194,6 +199,7 @@
             </tbody>
         </table>
         <!-- End: US_5 -->
+        <br>
         <!-- Start: US_6 -->
         <b>User Story ID: US_6</b>
         <table>
@@ -230,6 +236,7 @@
             </tbody>
         </table>
         <!-- End: US_6 -->
+        <br>
         <!-- Start: US_7 -->
         <b>User Story ID: US_7</b>
         <table>
@@ -266,6 +273,7 @@
             </tbody>
         </table>
         <!-- End: US_7 -->
+        <br>
         <!-- Start: US_8 -->
         <b>User Story ID: US_8</b>
         <table>
@@ -302,6 +310,7 @@
             </tbody>
         </table>
         <!-- End: US_8 -->
+        <br>
         <!-- Start: US_9 -->
         <b>User Story ID: US_9</b>
         <table>
