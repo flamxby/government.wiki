@@ -6,3 +6,7 @@ tba
 * [[User Stories]]
 * [[Team Schedule]]
 * [[Presentation]]
+
+### Getting Started
+* [Project Installation Instructions]()
+
