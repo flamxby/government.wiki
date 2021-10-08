@@ -14,7 +14,7 @@ TBA
 
 ***
 
-## Team Members and contributors
+## Team Members And Contributors
 ### Product Owner
 * [Purich TRAINORAPONG](https://github.com/jeanyjean)
 ### Scrum Master
