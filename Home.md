@@ -7,7 +7,7 @@ TBA
 * [[Requirements]]
 * [[User Stories]]
 * [[Team Schedule]]
-* [[API Plan And Budget]]
+* [[API Plan and Budget]]
 * [[Presentation]]
 
 ### Getting Started
@@ -15,7 +15,7 @@ TBA
 
 ***
 
-## Team Members And Contributors
+## Team Members and Contributors
 ### Product Owner
 * [Purich TRAINORAPONG](https://github.com/jeanyjean)
 ### Scrum Master
