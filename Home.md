@@ -11,8 +11,7 @@ TBA
 * [[Presentation]]
 
 ### Getting Started
-TBA
-
+* [Project Installation Instructions](https://github.com/flamxby/government-information/blob/main/INSTALL.md)
 ***
 
 ## Team Members and Contributors
