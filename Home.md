@@ -1,5 +1,5 @@
 # Government
-TBA
+Government is a module that prepares the booking master data, provides booking data to the Service Sites and Service Takers, Accommodate Priority Change, Update vaccination taken data, Cancel unnecessary bookings data to the service sites, and provide a report of the number of vaccination takers per site per day.
 ***
 
 ## Project Documents
