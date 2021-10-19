@@ -1,5 +1,5 @@
 # Government
-Government is a module that prepares the booking master data, provides booking data to the Service Sites and Service Takers, Accommodate Priority Change, update vaccination taken data, cancel unnecessary bookings data to the service sites, and provide a report of the number of vaccination takers per site per day.
+Government is a module that prepares the booking master data, provides booking data to the Service Sites and Service Takers, accommodate priority change, update vaccination taken data, cancel unnecessary bookings data to the service sites, and provide a report of the number of vaccination takers per site per day.
 ***
 
 ## Project Documents
