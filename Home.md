@@ -11,7 +11,7 @@ Government is a module that prepares the booking master data, provides booking d
 * [[Presentation]]
 
 ### Getting Started
-* [Project Installation Instructions](https://github.com/flamxby/government-information/blob/main/INSTALL.md)
+* [Project Installation Instructions](https://github.com/flamxby/government/blob/master/INSTALL.md)
 
 ### Iteration Plan
 * [[Iteration 1 Plan]] and [Task Board](https://github.com/flamxby/government/projects/1)
