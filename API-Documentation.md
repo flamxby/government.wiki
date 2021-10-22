@@ -62,7 +62,7 @@ The following permissions are available:
 | Delete reservation       | Grants the ability to delete a reservation.   |
 
 
-Once you have an authorization code, you may exchange it for a 60 minute access token with which you can make authenticated requests on behalf of the user. To acquire an access token, make a form-encoded server-side POST request:
+Once you have an authorization code, you may exchange it for a 60 minutes access token with which you can make authenticated requests on behalf of the user. To acquire an access token, make a form-encoded server-side POST request:
 
 ```
 POST /login HTTP/1.1
@@ -92,7 +92,7 @@ With the following parameters:
 | `access_token`  | string       | required   | A token that is valid for 60 minutes and may be used to perform authenticated requests on behalf of the user. |
 
 
-Access tokens is consecutive strings of base 64, like this:
+Access tokens are consecutive strings of base 64, like this:
 
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxODE4MTgxODE4MTgxIiwiZXhwIjoxNjM0OTE5NzEwfQ.It8ku-DPba46Cs-uaB3aFictF-7WrhOtyyNFmxPQbok
@@ -211,7 +211,7 @@ Where a Reservation Object is:
 | register_timestamp | datetime | The datetime as an ISO format e.g., "2021-10-22T14:52:14.933Z" |
 | name       | string | The name of the user e.g., "Peter"                           |
 | surname    | string | The surname of the user e.g., "Parker"                       |
-| birth_date | date   | required  | The birthdate of the user e.g., "2001-08-21"                 |
+| birth_date | date   |  The birthdate of the user e.g., "2001-08-21"                 |
 | citizen_id | string | The citizen id of the user (13 digits) e.g., "1134506547512" |
 | occupation | string | The occupation of the user e.g., "Doctor"                    |
 | address    | string | The address of the user e.g., "Bangkok"                      |
@@ -260,7 +260,7 @@ Where a Reservation Object is:
 | register_timestamp | datetime | The datetime as an ISO format e.g., "2021-10-22T14:52:14.933Z" |
 | name       | string | The name of the user e.g., "Peter"                           |
 | surname    | string | The surname of the user e.g., "Parker"                       |
-| birth_date | date   | required  | The birthdate of the user e.g., "2001-08-21"                 |
+| birth_date | date   | The birthdate of the user e.g., "2001-08-21"                 |
 | citizen_id | string | The citizen id of the user (13 digits) e.g., "1134506547512" |
 | occupation | string | The occupation of the user e.g., "Doctor"                    |
 | address    | string | The address of the user e.g., "Bangkok"                      |
@@ -319,7 +319,7 @@ Where a Reservation Object is:
 | register_timestamp | datetime | The datetime as an ISO format e.g., "2021-10-22T14:52:14.933Z" |
 | name       | string | The name of the user e.g., "Peter"                           |
 | surname    | string | The surname of the user e.g., "Parker"                       |
-| birth_date | date   | required  | The birthdate of the user e.g., "2001-08-21"                 |
+| birth_date | date   | The birthdate of the user e.g., "2001-08-21"                 |
 | citizen_id | string | The citizen id of the user (13 digits) e.g., "1134506547512" |
 | occupation | string | The occupation of the user e.g., "Doctor"                    |
 | address    | string | The address of the user e.g., "Bangkok"                      |
@@ -384,7 +384,7 @@ Where a Reservation Object is:
 | register_timestamp | datetime | The datetime as an ISO format e.g., "2021-10-22T14:52:14.933Z" |
 | name       | string | The name of the user e.g., "Peter"                           |
 | surname    | string | The surname of the user e.g., "Parker"                       |
-| birth_date | date   | required  | The birthdate of the user e.g., "2001-08-21"                 |
+| birth_date | date   | The birthdate of the user e.g., "2001-08-21"                 |
 | citizen_id | string | The citizen id of the user (13 digits) e.g., "1134506547512" |
 | occupation | string | The occupation of the user e.g., "Doctor"                    |
 | address    | string | The address of the user e.g., "Bangkok"                      |
@@ -469,7 +469,7 @@ Where a Reservation Object is:
 | register_timestamp | datetime | The datetime as an ISO format e.g., "2021-10-22T14:52:14.933Z" |
 | name       | string | The name of the user e.g., "Peter"                           |
 | surname    | string | The surname of the user e.g., "Parker"                       |
-| birth_date | date   | required  | The birthdate of the user e.g., "2001-08-21"                 |
+| birth_date | date   | The birthdate of the user e.g., "2001-08-21"                 |
 | citizen_id | string | The citizen id of the user (13 digits) e.g., "1134506547512" |
 | occupation | string | The occupation of the user e.g., "Doctor"                    |
 | address    | string | The address of the user e.g., "Bangkok"                      |
