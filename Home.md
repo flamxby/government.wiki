@@ -12,8 +12,9 @@ Government is a module that prepares the booking master data, provides booking d
 * [[User Stories]]
 * [[Team Schedule]]
 * [[API Plan and Budget]]
-* [[Presentation]]
 * [[API Documentation]]
+* [[Presentation]]
+
 
 ### Getting Started
 * [Project Installation Instructions](https://github.com/flamxby/government/blob/master/INSTALL.md)
