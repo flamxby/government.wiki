@@ -76,7 +76,7 @@ If successful, you will receive back an access token response:
 
 ```
 HTTP/1.1 201 OK
-Content-Type: application/json; charset=utf-8
+Content-Type: application/json
 
 {
   "access_token": {{access_token}}, 
@@ -126,7 +126,7 @@ Example response:
 
 ```
 HTTP/1.1 200 OK
-Content-Type: application/json; charset=utf-8
+Content-Type: application/json
 
 {
   "user_id": 1,
@@ -185,7 +185,7 @@ Example response:
 
 ```
 HTTP/1.1 200 OK
-Content-Type: application/json; charset=utf-8
+Content-Type: application/json
 
 [
    {
@@ -236,7 +236,7 @@ In the response, the user is presented with the reservation id, register timesta
 
 ```
 HTTP/1.1 200 OK
-Content-Type: application/json; charset=utf-8
+Content-Type: application/json
 
 {
    "reservation_id":2,
@@ -270,7 +270,7 @@ Possible errors:
 | Error code           | Description                                     |
 | ---------------------|-------------------------------------------------|
 | 404 Not found  | Send a request but no object was found.|
-| 422 Unprocessable Entity| 	Validation Error |
+| 422 Unprocessable Entity| Validation Error |
 
 
 #### Get reservation from reservation's id
@@ -295,7 +295,7 @@ Example response:
 
 ```
 HTTP/1.1 200 OK
-Content-Type: application/json; charset=utf-8
+Content-Type: application/json
 
 {
    "reservation_id":1,
@@ -360,7 +360,7 @@ Example response:
 
 ```
 HTTP/1.1 200 OK
-Content-Type: application/json; charset=utf-8
+Content-Type: application/json
 
 {
    "reservation_id":1,
@@ -413,7 +413,7 @@ Example response:
 
 ```
 HTTP/1.1 200 OK
-Content-Type: application/json; charset=utf-8
+Content-Type: application/json
 
 "Delete Successfully"
 ```
@@ -443,7 +443,7 @@ Example response:
 
 ```
 HTTP/1.1 200 OK
-Content-Type: application/json; charset=utf-8
+Content-Type: application/json
 
 [
    {
