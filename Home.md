@@ -14,6 +14,7 @@ Government is a module that prepares the booking master data, provides booking d
 * [[API Plan and Budget]]
 * [[API Documentation]]
 * [[Measurement and Analysis]]
+* [[Configuration Management]]
 * [[Presentation]]
 
 
