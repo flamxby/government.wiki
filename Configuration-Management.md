@@ -46,6 +46,7 @@ Top Level of Configuration Item<Configuration Item>
     - We can recover all documents from Google Docs. The original version of all documents is stored in Google Docs, including the draft.
 - Access Control
   - Each action on the document is assigned access to each role.
+
 _[Access permission might be changed as appropriate later.]_
 
 | Document action                | Product Owner | Scrum Master | Development Team |
@@ -76,7 +77,9 @@ _[Access permission might be changed as appropriate later.]_
     - We can recover all source codes from each author’s computer. The original version of all source codes is stored in each author’s computer, and the draft codes are located in each branch in the GitHub repository.
 - Access Control
   - Each action on the document is assigned access to each role.
+
 _[Access permission might be changed as appropriate later.]_
+
 | Repository action                                                       | Product Owner | Scrum Master | Development Team |
 |-------------------------------------------------------------------------|:-------------:|:------------:|:----------------:|
 | Push to protected branches                                              |       ✔       |       ✔      |         X        |
