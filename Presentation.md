@@ -3,3 +3,4 @@
 * [API Plan and Budget](https://docs.google.com/presentation/d/1TCTIZIIJMJsu0PmIvIOtS277rxWMp21rsj0TIrzkC7U/edit?usp=sharing)
 * [Measurement and Analysis](https://docs.google.com/presentation/d/17AXG4YHeEcNqMoKAm7Pw5756FnHJ4g3-a8D5IvPcRw8/edit?usp=sharing)
 * [Configuration Management](https://docs.google.com/presentation/d/1uFZQL06CF5ELv9JrER_eAYUAoNL5czWWwNLo29wpwUo/edit?usp=sharing)
+* [Project Monitoring and Control](https://docs.google.com/presentation/d/1paY66d4xxGqODtlC5Y2BmL1XPzk4VZ3tP_VaDdS7tNU/edit?usp=sharing)
