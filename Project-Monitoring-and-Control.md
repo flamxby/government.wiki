@@ -15,7 +15,7 @@
 ## 1.2 Identify Significant Deviations
 From the [PERT diagram](https://github.com/flamxby/government/wiki/Team-Schedule) that our group made, the user stories that are part of the critical path are the red color one which consists of User Story 9, 2, 5, and 8 that is each other's dependency. User Story 9, 2, and 5 are complete which leaves only user story 8 that is still in progress and we think that this is not a significant deviation since no other user story or functions depend on the user story 8.
 ## 1.3 Records of Commitment Reviews
-One of our commitments to the project is that we make an [information hub](https://github.com/flamxby/government-information) that keeps all of our projects information, documents, and everything necessary for the project to achieve success.
+Our commitments to the project is that we make an [information hub](https://github.com/flamxby/government-information) that keeps all of our projects information, documents, and everything necessary for the project to achieve success and pull request to show what each sprint add and get the approval of all the team members.
 ## 1.4 Records of Data Management
 We have good data management by planning the process of the workflow and the working of project’s document like planning the workflow in [gantt chart](https://docs.google.com/spreadsheets/u/1/d/1s7CSyxSkqsnGlNPKdb7EVfM7gDzCmeE9mbIoNWqFCsU/edit) and an update to the [information hub](https://github.com/flamxby/government-information) every time there is an update to the documentation.
 ## 2.1 List of Issues Needing Corrective Actions
