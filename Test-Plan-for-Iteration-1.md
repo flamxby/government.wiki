@@ -14,42 +14,42 @@
 ***
 
 ## Product Under Test
-Test that the module can create an account, login, and logout, and have up-to-date about list of appointments.
+Service Site can get an up-to-date list of appointments. The user can create an account, log in, and log out, and the module has an up-to-date list of appointments.
 
 ## Business Case
 ### Benefits
-- To make sure user can create an account successfully 
-- To make sure user can login successfully
-- To make sure user can logout successfully
-- To make sure user can view an up-to-date list of appointments
+- To make sure users can create an account successfully 
+- To make sure users can log in successfully
+- To make sure users can log out successfully
+- To make sure users can view an up-to-date list of appointments
 
 ### Risks of Not Testing
 - User might not be able to create an account properly
 - User can input the wrong information
-- User might not be able to login properly
-- User can login with wrong information
-- User might not be able to logout properly
+- User might not be able to log in properly
+- User can log in with wrong information
+- User might not be able to log out properly
 - User might not be able to view an up-to-date list of appointments
 
 ## Test Objectives
-- Check if user input the right information to create an account
-- Check if user input the right information to login
-- User can get the correct access token to login
-- User can logout with the current account
+- Check if the user input the right information to create an account
+- Check if the user input the right information to log in
+- User can get the correct access token to log in
+- User can log out with the current account
 - User get the correct and up-to-date list
 
 ## Test Tools
 - PyTest
 
 ## Test Tasks
-- Test if the user input all the require information
+- Test if the user input all the required information
 - Test if the user input the right information
 - Test if the user can't input more than the required information
 - Test if the user can't input the same citizen id
-- Test if the user can login with their username and password successfully
-- Test if the user can't login with incorrect username and password
-- Test if the user can logout with the current session 
-- Test if the user can't logout without a session
+- Test if the user can log in with their username and password successfully
+- Test if the user can't log in with an incorrect username and password
+- Test if the user can log out with the current session 
+- Test if the user can't log out without a session
 - Test if the list is correct and up-to-date
 
 ## Test Schedule
