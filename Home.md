@@ -16,6 +16,7 @@ Government is a module that prepares the booking master data, provides booking d
 * [[Measurement and Analysis]]
 * [[Configuration Management]]
 * [[Project Monitoring and Control]]
+* [[Quality Assurance]]
 * [[Presentation]]
 
 
