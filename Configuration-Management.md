@@ -14,7 +14,7 @@
 Top Level of Configuration Item<Configuration Item>
 ```
 > Examples:
-> * Documents<API documentation
+> * Documents<API documentation>
 > * Source Codes<Functions>
 
 - Specify when each Configuration Item is placed under Configuration Management:
