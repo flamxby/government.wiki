@@ -7,6 +7,7 @@ Documentation for [Flamby (Government)](https://flamxby.herokuapp.com/docs)’s 
 - [Overview](#1-overview)
 - [Authentication](#2-authentication)
   - [JWT tokens](#21-jwt-tokens)
+    - [How to get an auth token](#how-to-get-an-auth-token)
 - [Resources](#3-resources)
   - [Users](#31-users)
     - [Getting the authenticated user’s details](#getting-the-authenticated-users-details)
@@ -97,6 +98,11 @@ Access tokens are consecutive strings of base 64, like this:
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxODE4MTgxODE4MTgxIiwiZXhwIjoxNjM0OTE5NzEwfQ.It8ku-DPba46Cs-uaB3aFictF-7WrhOtyyNFmxPQbok
 ```
+
+#### How to get an auth token:
+1. Go to the `POST` /user/ and create the user.
+2. Go to the `POST` /login and input your username and your password (_use **citizen id** to your username_). 
+3. Then, the user will get an `access token` in the **response body**.
 
 ## 3. Resources
 
