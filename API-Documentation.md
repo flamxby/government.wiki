@@ -8,6 +8,7 @@ Documentation for [Flamby (Government)](https://flamxby.herokuapp.com/docs)’s 
 - [Authentication](#2-authentication)
   - [JWT tokens](#21-jwt-tokens)
     - [How to get an auth token](#how-to-get-an-auth-token)
+  - [Login](#22-login)
 - [Resources](#3-resources)
   - [Users](#31-users)
     - [Getting the authenticated user’s details](#getting-the-authenticated-users-details)
@@ -62,6 +63,12 @@ The following permissions are available:
 | Update reservation  | Grants the ability to update a reservation.     | 
 | Delete reservation       | Grants the ability to delete a reservation.   |
 
+#### How to get an auth token:
+1. Go to the `POST` /user/ and create the user.
+2. Go to the `POST` /login and input your username and your password (_use **citizen id** to your username_). 
+3. Then, the user will get an `access token` in the **response body**.
+
+### 2.2 Login
 
 Once you have an authorization code, you may exchange it for a 60 minutes access token with which you can make authenticated requests on behalf of the user. To acquire an access token, make a form-encoded server-side POST request:
 
@@ -98,11 +105,6 @@ Access tokens are consecutive strings of base 64, like this:
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxODE4MTgxODE4MTgxIiwiZXhwIjoxNjM0OTE5NzEwfQ.It8ku-DPba46Cs-uaB3aFictF-7WrhOtyyNFmxPQbok
 ```
-
-#### How to get an auth token:
-1. Go to the `POST` /user/ and create the user.
-2. Go to the `POST` /login and input your username and your password (_use **citizen id** to your username_). 
-3. Then, the user will get an `access token` in the **response body**.
 
 ## 3. Resources
 
