@@ -79,6 +79,12 @@ Content-Type: application/x-www-form-urlencoded
 Accept: application/json
 Accept-Charset: utf-8
 ```
+With the following request body:
+
+| Field        | Type   | Required? |                          Description                         |
+|------------|--------|-----------|------------------------------------------------------------|
+| username | string | required  | The citizen id of the user (13 digits) e.g., "1134506547512" |
+| password   | string | required  | The password of the user e.g., "Verystrongpassword"          |
 
 If successful, you will receive back an access token response:
 
