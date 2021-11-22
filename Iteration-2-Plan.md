@@ -11,7 +11,7 @@
 1. The APIs work properly.
 2. User can create an appointment.
 3. Appointment data are stored in the database.
-4. All code pass the tests.
+4. All code passes the tests.
 5. All code is committed to GitHub.
 
 ## Retrospective
