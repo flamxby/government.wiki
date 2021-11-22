@@ -9,8 +9,8 @@
 6. Module Handle error when user didn’t enter all the necessary information.
 
 ## Evaluation Criteria
-1. Module can runs.
+1. The APIs work properly.
 2. User can create an appointment.
-3. User can create a schema for appointment.
-4. User can create a model for appointment.
-5. User can 
+3. Store appointment data into the database
+4. All code pass the tests.
+5. All code is committed to GitHub.
