@@ -15,4 +15,10 @@
 4. All code pass the tests.
 5. All code is committed to GitHub.
 
-## Retrospective and TA Suggestions
+## Retrospective
+Retrospective: 
+What went right?: 
+What went wrong?:
+What can be improved?:
+What we've done?:
+What we're going to work on next?:
