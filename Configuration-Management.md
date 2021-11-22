@@ -90,9 +90,9 @@ _[Access permission might be changed as appropriate later.]_
 | Open issues                                                             |       ✔       |       ✔      |         ✔        |
 | Close issues they opened themselves                                     |       ✔       |       ✔      |         ✔        |
 | Reopen issues they closed themselves                                    |       ✔       |       ✔      |         ✔        |
-| Have an issue assigned to them                                          |       ✔       |       ✔      |         X        |
-| Edit and delete anyone's comments on commits, pull requests, and issues |       ✔       |       ✔      |         X        |
-| Close, reopen, and assign all issues and pull requests                  |       ✔       |       ✔      |         X        |
+| Have an issue assigned to them                                          |       ✔       |       ✔      |         ✔        |
+| Edit and delete anyone's comments on commits, pull requests, and issues |       ✔       |       ✔      |         ✔        |
+| Close, reopen, and assign all issues and pull requests                  |       ✔       |       ✔      |         ✔        |
 | Request pull request reviews                                            |       ✔       |       ✔      |         ✔        |
 | Submit reviews on pull requests                                         |       ✔       |       ✔      |         ✔        |
-| Merge a pull request                                                    |       ✔       |       ✔      |         X        |
+| Merge a pull request                                                    |       ✔       |       ✔      |         ✔        |
