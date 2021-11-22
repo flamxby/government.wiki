@@ -52,14 +52,14 @@ _[Access permission might be changed as appropriate later.]_
 
 | Document action                | Product Owner | Scrum Master | Development Team |
 |--------------------------------|:-------------:|:------------:|:----------------:|
-| Create the document            |       ✔       |       ✔      |         X        |
+| Create the document            |       ✔       |       ✔      |         ✔        |
 | Edit the document              |       ✔       |       ✔      |         ✔        |
 | Delete the document            |       ✔       |       ✔      |         X        |
 | Make a copy of the document    |       ✔       |       ✔      |         ✔        |
 | Add a comment to the document  |       ✔       |       ✔      |         ✔        |
 | Add suggestion to the document |       ✔       |       ✔      |         ✔        |
-| View revision history          |       ✔       |       ✔      |         X        |
-| Push to Information Hub        |       ✔       |       ✔      |         X        |
+| View revision history          |       ✔       |       ✔      |         ✔        |
+| Push to Information Hub        |       ✔       |       ✔      |         ✔        |
 
 ## Source Codes
 - Configuration Management System:
@@ -91,6 +91,6 @@ _[Access permission might be changed as appropriate later.]_
 | Have an issue assigned to them                                          |       ✔       |       ✔      |         X        |
 | Edit and delete anyone's comments on commits, pull requests, and issues |       ✔       |       ✔      |         X        |
 | Close, reopen, and assign all issues and pull requests                  |       ✔       |       ✔      |         X        |
-| Request pull request reviews                                            |       ✔       |       ✔      |         X        |
+| Request pull request reviews                                            |       ✔       |       ✔      |         ✔        |
 | Submit reviews on pull requests                                         |       ✔       |       ✔      |         ✔        |
 | Merge a pull request                                                    |       ✔       |       ✔      |         X        |
