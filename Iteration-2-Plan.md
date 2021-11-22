@@ -10,3 +10,7 @@
 
 ## Evaluation Criteria
 1. Module can runs.
+2. User can create an appointment.
+3. User can create a schema for appointment.
+4. User can create a model for appointment.
+5. User can 
