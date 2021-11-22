@@ -14,3 +14,5 @@
 3. Store appointment data into the database
 4. All code pass the tests.
 5. All code is committed to GitHub.
+
+## Retrospective and TA Suggestions
