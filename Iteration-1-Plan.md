@@ -24,8 +24,8 @@
 
 ## Retrospective
 - **Retrospective:** 
-    - **What went right?:** Make the admin page show the user's name on Project Objects and change the type of some HTML to get the values. Make a web application that can collect data from users’ profiles and make a basic calculator page that can calculate.
-    - **What went wrong?:** There is still a little work left that is not done on time. And after our daily meetings, we found some bugs in the code but we already fixed them.
-    - **What can be improved?:** We will try to arrange the time and work accordingly and pay more attention to details when reviewing.
-    - **What we've done?:** In iteration 4, we have more tasks than the previous iteration but we have done all works. A web application can collect birthday and gender from users’ profiles. The calculator in a web application can calculate. 
-    - **What we're going to work on next?:** Make a web application that can collect the sleep data from the sleep cycle calculated from the user's input time.
+    - **What went right?:** Build a module that can create a path for a user's logging in and out. A module that can generate a schema, model, and path for the user to get the most up-to-date list. Also included is a module for encrypting passwords, storing user sessions in the database, and deleting them. When a user enters incorrect or missing information, handle the errors. 
+    - **What went wrong?:** All of the tasks were completed on time and in accordance with our strategy. 
+    - **What can be improved?:** The time period could be extended. We had to work extremely hard even though we completed everything on time. As a result, if we extend the time, we won't have to work as hard and will have plenty of time to review.
+    - **What we've done?:** We have completed all tasks. Our module may verify the system's functionality and retrieve an up-to-date list of appointments. 
+    - **What we're going to work on next?:** Make a module that can create an appointment.
