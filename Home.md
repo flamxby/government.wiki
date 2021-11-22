@@ -33,6 +33,10 @@ Government is a module that prepares the booking master data, provides booking d
 * [[Test Plan for Iteration 2]]
 * [[Test Plan for Iteration 3]]
 
+## Related Repositories
+* [Information Hub](https://github.com/flamxby/government-information)
+* [Vaccination Report](https://github.com/flamxby/government-chart)
+
 ***
 ## Team Members and Contributors
 ### Product Owner
