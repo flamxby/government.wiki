@@ -1,31 +1,26 @@
 **Goal:** Authentication of module's system work and can get an up-to-date list of appointments.
 
 ## Features
-1. A module can create a path for creating a user.
-2. A module can create a schema for the user.
-3. A module can create a model for the user (id, username, password)
-4. A module can encrypt the password.
-5. A module can store user data into the database.
-6. Handle error when the user didn’t enter all the necessary information.
-7. Handle errors when entering the wrong information.
-8. A module can create a path for logging in a user.
-9. Validate the inputted information.
-10. Handle error for incorrect credentials.
-11. Create a path for logging out a user.
-12. A module can delete the user session.
-13. A module can create a path for getting an up-to-date list of appointments.
+1. Users can create an account.
+2. Module can encrypt the password.
+3. Users' data are stored in the database.
+4. Handle error when the user didn’t enter all the necessary information.
+5. Handle errors when entering the wrong information.
+6. Users can log in.
+7. Module validates the inputted information.
+8. Handle errors for incorrect credentials.
+9. Users can log out.
+10. Users can get an up-to-date list of appointments.
 
 ## Evaluation Criteria
-1. Users can logging in.
-2. Users can create an account.
+1. Users can create an account.
+2. Users can log in.
 3. Users' data are stored in the database.
-4. Inputted information is validated. 
-5. User sessions can be deleted.
-6. Users can logging out.
-7. The APIs work properly.
-8. Users can get an up-to-date list of appointments.
-9. All code pass the tests.
-10. All code is committed to GitHub.
+4. Users can log out.
+5. Users can get an up-to-date list of appointments.
+6. The APIs work properly.
+7. All code pass the tests.
+8. All code is committed to GitHub.
 
 ## Retrospective
 - **Retrospective:** 
