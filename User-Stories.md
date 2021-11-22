@@ -201,7 +201,7 @@
         <!-- End: US_5 -->
         <br>
         <!-- Start: US_6 -->
-        <b>User Story ID: US_6</b>
+        <strike><b>User Story ID: US_6</b>
         <table>
             <thead>
                 <tr>
@@ -236,6 +236,7 @@
             </tbody>
         </table>
         <!-- End: US_6 -->
+        </strike>
         <br>
         <!-- Start: US_7 -->
         <b>User Story ID: US_7</b>
