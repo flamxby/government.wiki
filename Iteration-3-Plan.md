@@ -25,8 +25,8 @@ A module that has a simple CRUD of appointments that work properly and only logg
 
 ## Retrospective
 - **Retrospective:** 
-    - **What went right?:** 
-    - **What went wrong?:** 
-    - **What can be improved?:** 
-    - **What we've done?:** 
-    - **What we're going to work on next?:** 
+    - **What went right?:** Create a module that allows users to edit, cancel, and view appointments. The user can also acquire and view the report on a single page. Viewing, editing, canceling, and inputting the incorrect information type are all handled by this module. All new appointments can be requested through the service portal. 
+    - **What went wrong?:** We have a lot of work to do in iteration 3. So we made a mistake and posted in the "Project Monitoring And Control" google docs that we finished the work late. We are not yet late on the day that we are working on Project Monitoring And Control, but we are aware that we are already late. And there you have it, our cute little blunders.
+    - **What can be improved?:** Because we still have a lot of work to do on iteration 3, which is why we're making mistakes. We may cut the effort on this iteration and add to iteration 2, as well as lower the time period on iteration 2 in order to expand it on iteration 3.
+    - **What we've done?:** We have completed all tasks and addressed all errors. Only logged-in users can use the most of the API functions, and our module includes a simple CRUD of appointments that works fine. 
+    - **What we're going to work on next?:** There is nothing else to do because we are at the conclusion of this iteration, which means we are also at the end of the project. As a result, we congratulate ourselves on completing the job successfully.
