@@ -8,6 +8,10 @@ A module that has a simple CRUD of appointments that work properly and only logg
 4. Service site can request all the new appointments.
 5. Users can get the report.
 6. Users can see the report on a page.
+7. Handle error when viewing an appointment that doesn’t exist
+8. Handle error when editing an appointment that doesn’t exist
+9. Handle error when user input the wrong information’s type
+10. Handle error when canceling an appointment that don’t exist.
 
 ## Evaluation Criteria
 1. The APIs work properly.
