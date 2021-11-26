@@ -8,16 +8,16 @@
 ## IDENTIFY CONFIGURATION ITEMS
 
 - Configuration Items:
-  - Documents<API documentation>
-  - Source Codes<Functions>
+  - Documents
+  - Source Codes
 
 - Unique Identifiers:
 ```
 Top Level of Configuration Item<Configuration Item>
 ```
 > Examples:
-> * Documents<API documentation>
-> * Source Codes<Functions>
+> * Documents <`API documentation`> 
+> * Source Codes <`Functions`>
 
 - Specify when each Configuration Item is placed under Configuration Management:
    - Criteria for determining when to place Documents under configuration management include the following: _When all the necessary information is included_
