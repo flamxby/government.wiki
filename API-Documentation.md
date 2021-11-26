@@ -1,6 +1,6 @@
 # Flamby (Government)’s API documentation
 
-Documentation for [Flamby (Government)](https://flamxby.herokuapp.com/docs)’s API.
+Documentation for [Flamby (Government)](https://flamxby.herokuapp.com/docs)’s APIs.
 
 ## Contents
 
