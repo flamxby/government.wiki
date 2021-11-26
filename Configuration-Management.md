@@ -8,8 +8,8 @@
 ## IDENTIFY CONFIGURATION ITEMS
 
 - Configuration Items:
-  - Documents
-  - Source Codes
+  - Documents<API documentation>
+  - Source Codes<Functions>
 
 - Unique Identifiers:
 ```
