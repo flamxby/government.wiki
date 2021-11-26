@@ -1,5 +1,5 @@
 # Background
-![503fe25d5cb142492dfd5cf0fe23667a.png](https://www.img.in.th/images/503fe25d5cb142492dfd5cf0fe23667a.png)
+![1d711cdc0ebbd9be6b34006e14a60dfb.png](https://www.img.in.th/images/1d711cdc0ebbd9be6b34006e14a60dfb.png)
 
 According to the current situation of our world, the [coronavirus](https://www.who.int/thailand/health-topics/coronavirus) has been spreading all over the world and evolving into many new variants at a very fast rate resulting in the change of our life that have to live with [COVID-19](https://g.co/kgs/KW74t8) in mind. [Vaccines](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/question-and-answers-hub/q-a-detail/coronavirus-disease-(covid-19)-vaccines?adgroupsurvey={adgroupsurvey}&gclid=CjwKCAiA1uKMBhAGEiwAxzvX98E4cKiM9AjR6LhwVXdauNpUjd-2DNHl97Jlt6j6QFaIaUKB0e1SPxoCZOEQAvD_BwE) have been researched and created to resist [COVID-19](https://g.co/kgs/KW74t8) so humans can live a normal life. Referencing from real life, finding and getting vaccines into the country is the job of many organizations including providing people in the country to receive vaccination thoroughly. One of the key roles that are involved in managing and administering the vaccines in the country thoroughly is the government.
 
