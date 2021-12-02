@@ -16,7 +16,7 @@ Government is a module that prepares the booking master data, provides booking d
 * [[Measurement and Analysis]]
 * [[Configuration Management]]
 * [[Project Monitoring and Control]]
-* [Quality Assurance For WCG Group](https://github.com/flamxby/government/wiki/Quality-Assurance)
+* [Quality Assurance For WCG Group](https://github.com/flamxby/government/wiki/Quality-Assurance-For-WCG-Group)
 * [[Presentation]]
 
 
