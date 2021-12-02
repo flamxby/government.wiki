@@ -76,7 +76,7 @@ Service Taker can cancel the appointment of a patient, edit an appointment’s d
 | 18-Nov-2021 | 20-Nov-2021 |
 
 ## File Location
-[```TBA``` ]()
+[``` tests/test_reservation.py``` ](https://github.com/flamxby/government/blob/master/tests/test_reservation.py)
 
 ## Responsibilities
 - Product Owner
