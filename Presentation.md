@@ -5,4 +5,5 @@
 * [Configuration Management](https://docs.google.com/presentation/d/1uFZQL06CF5ELv9JrER_eAYUAoNL5czWWwNLo29wpwUo/edit?usp=sharing)
 * [Project Monitoring and Control](https://docs.google.com/presentation/d/1paY66d4xxGqODtlC5Y2BmL1XPzk4VZ3tP_VaDdS7tNU/edit?usp=sharing)
 * [Quality Assurance](https://docs.google.com/presentation/d/1vxgoyYxfS773_D230VgdBo-CW5R0_5MIb47v_F0vxpA/edit?usp=sharing)
+* [Product Integration Sequence](https://docs.google.com/presentation/d/1Q4zivp-n6AP3Cy1ZlMyoEW9LnDlARpxV9aTvPvx6muM/edit?usp=sharing)
 * [Final](https://docs.google.com/presentation/d/1D_UwxaRkWru5ULT5HXgp-7qrx5zcj-lQhdi5xon1GTE/edit?usp=sharing)
